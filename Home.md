@@ -13,3 +13,9 @@ Additional mechanics:
 
 ### Choice based text game
 Narrative dialog game where player is in the situation where they are talking to people they once new, but forgot.
+
+## Graphics
+Three layers:
+- Two point perspective projection (no vertical distortion). Used to render NPC, memory cards and environment.
+- Full 3D Pointclouds rendered over the previous layer.
+- 2D layer to render dialog text and UI.
