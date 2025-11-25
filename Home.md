@@ -2,8 +2,10 @@
 
 Converse with strangers who expects you to know them. Who are these people and where should you know them from? Recall shared experiences from your memory, before upsetting your interlocutors too much with your forgetfulness.
 
-## Mechanics
-Mainly memory game and text dialog.
+Gradually, you remember your plans to present an invention of yours at the annual space symposium. An important opportunity to find partners to develop the first prototype of your new propulsion system for space-cycles! Can you manage to sort your memories before the conference is over and the business opportunities are gone?
+
+## Game Mechanics
+This game seeks to combine the mechanics of a choice based text game, and the popular card game about revealing matching pairs known as "Memory" or "Concentration". 
 
 ### Memory game
 Very well known card game.
