@@ -2,10 +2,12 @@
 
 Converse with strangers who expects you to know them. Who are these people and where should you know them from? Recall shared experiences from your memory, before upsetting your interlocutors too much with your forgetfulness.
 
-Gradually, you remember your plans to present an invention of yours at the annual space symposium. An important opportunity to find partners to develop the first prototype of your new propulsion system for space-cycles! Can you manage to sort your memories before the conference is over and the business opportunities are gone?
+Gradually, you remember that you wanted to present your newest invention at the annual space symposium this week. An important opportunity to find partners for the development of the first prototype of your new propulsion system for space-cycles! Can you sort out your memories before the conference ends and the potential business partners disperse back to their works?
 
-## Game Mechanics
-This game seeks to combine the mechanics of a choice based text game, and the popular card game about revealing matching pairs known as "Memory" or "Concentration". 
+The player takes the role of an independent researcher attending a conference where they wish to find a partner to develop a first prototype of their newest invention. But His memories are failing him. Where does he know this person from? Was it one of his former students? Or a colleague?
+
+## Game Design
+This game seeks to combine the mechanics of a choice based text adventure, and the popular card game about revealing matching pairs known as "Memory" or "Concentration". The game presents scenes and NPCs from a first person perspective.
 
 ### Memory game
 Very well known card game.
