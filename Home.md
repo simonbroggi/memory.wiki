@@ -1,5 +1,7 @@
 # Memories - The horror of forgetting
 
+Converse with strangers who expects you to know them. Who are these people and where should you know them from? Recall shared experiences from your memory, before upsetting your interlocutors too much with your forgetfulness.
+
 ## Mechanics
 Mainly memory game and text dialog.
 
