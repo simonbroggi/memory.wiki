@@ -13,12 +13,8 @@ Ausführliche Projektbeschreibung:
 ### Projektbeschreibung
 A narrative game about the awkward experience of meeting people you should remember, but don’t. Play as an independent researcher attending a conference. Your plan was to reconnect with your business network and find a partner to create a prototype of your revolutionary propulsion system for space-cycles. Unfortunately, your memory is failing you. As you mingle with colleagues, former students, old friends, past lovers, and even distant relatives, everyone seems to expect you to remember them, and the experiences you shared.
 
-
-"Memories" blends choice-based dialogue with a matching-pairs card game: The player converses with NPCs who assume you know them, and might get upset or disappointed if they find out you don't. The choices shape their reactions, and the course of the story. Collecting matching pairs in a memory card game depicts the process of retrieving lost memories. The memory games are played against the NPC in parallel with the choice-based dialogue. Collecting pairs unlocks new dialogue options, allowing you to gradually remember who the NPC is and what your relationship was.
-
- A memory card game played against the NPC depicts the retrieval of lost memories of experiences shared with the NPC. 
-
-A choice based text dialog game in which you gradually remember the person you are talking to and your shared experiences. And why you are actually talking to them. 
+This game blends choice-based dialogue with a matching-pairs card game: The player converses with NPCs who assume you know them, and might get upset or disappointed if they find out you don't. The choices shape their reactions, and the course of the story. Collecting matching pairs in a memory card game depicts the process of retrieving lost memories. The memory games are played against the NPC in parallel with the choice-based dialogue. Collecting pairs unlocks new dialogue options, allowing you to gradually remember who the NPC is and what your relationship was. Allowing the NPC to collect pairs will make them advance in the dialog, and might make them discover your lacking memory, resulting in them being upset or disappointed.
+The goal of the game is to find a partner who can help you with your ambitious project of building a prototype of the space-cycle propulsion system you have been working on in seclusion for the past years.
 
 Entwicklungsstatus des Projekts: Concept phase
 Entwicklungsstart: November 3rd 2025
