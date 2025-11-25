@@ -8,6 +8,18 @@ A matching pairs card game played against an NPC while in a choice based dialog 
 Ausführliche Projektbeschreibung:
 "Memories - the horrors of forgetting" is a choice based dialog game about having forgotten people that were once close: Old school friends, past lovers, or perhaps even relatives. This situation is reflected in a memory card game in which the player faces the NPC they have forgotten: Players and NPCs take turns revealing pairs of cards that depict shared experiences from the past. In parallel the game offers a choice based dialog to the player. Turning cards rather then conversing with the NPC also affects the dialog: Revealing a pair of cards makes the player recall an experience and unlocks dialog options. The goal of the game is to remember the NPC and get out of the awkward situation of having forgotten them. Depending on the relationship/ NPC, the player might have the choice of bluffing about not having forgotten the NPC; The NPC might react sad or upset when they learn that the player has forgotten their time together. The goal is to regain memories of the person and the experiences shared with them.
 
+# V2
+
+### Projektbeschreibung
+A narrative game about the awkward experience of meeting people you should remember, but don’t. Play as an independent researcher attending a conference. Your plan was to reconnect with your business network and find a partner to create a prototype of your revolutionary propulsion system for space-cycles. Unfortunately, your memory is failing you. As you mingle with colleagues, former students, old friends, past lovers, and even distant relatives, everyone seems to expect you to remember them, and the experiences you shared.
+
+
+"Memories" blends choice-based dialogue with a matching-pairs card game: The player converses with NPCs who assume you know them, and might get upset or disappointed if they find out you don't. The choices shape their reactions, and the course of the story. Collecting matching pairs in a memory card game depicts the process of retrieving lost memories. The memory games are played against the NPC in parallel with the choice-based dialogue. Collecting pairs unlocks new dialogue options, allowing you to gradually remember who the NPC is and what your relationship was.
+
+ A memory card game played against the NPC depicts the retrieval of lost memories of experiences shared with the NPC. 
+
+A choice based text dialog game in which you gradually remember the person you are talking to and your shared experiences. And why you are actually talking to them. 
+
 Entwicklungsstatus des Projekts: Concept phase
 Entwicklungsstart: November 3rd 2025
 
