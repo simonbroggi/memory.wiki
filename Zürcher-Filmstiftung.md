@@ -15,6 +15,12 @@ Memories is a narrative game about the awkward experience of meeting people you 
 
 This game blends choice-based dialogue with a matching-pairs card game: The player converses with NPCs who assume you know them, and might get upset or disappointed if they find out you don't. The choices shape their reactions, and the course of the story. Collecting matching pairs in a memory card game depicts the process of retrieving lost memories. The memory games are played against the NPC in parallel with the choice-based dialogue. Collecting pairs unlocks new dialogue options, allowing you to gradually remember who the NPC is and what your relationship was. Allowing the NPC to collect pairs will make them advance in the dialog, and might make them discover your lacking memory, resulting in them being upset or disappointed. The goal of the game is to find a partner who can help you with your ambitious project of building a prototype of the space-cycle propulsion system you have been working on in seclusion for the past years.
 
+# V3
+
+Memories is a narrative game about the awkward and sometimes painful experience of meeting people you should remember, but don’t. Play as an independent researcher at a space conference, hoping to reconnect with colleagues and secure a partner for your revolutionary space-cycle propulsion prototype. Unfortunately your memory is failing: Everyone you meet expects you to recall the shared experiences that once bound you, friendships, mentorships, rivalries, even love, while you struggle to remember anything beyond formulas and construction plans.
+
+
+
 Entwicklungsstatus des Projekts: Concept phase
 Entwicklungsstart: November 3rd 2025
 
